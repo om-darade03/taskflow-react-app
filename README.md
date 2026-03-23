@@ -73,3 +73,12 @@ src/
 - Syne (display) + DM Sans (body) typography
 - Brand blue accent (#2563eb)
 - Smooth spring animations throughout
+
+## 👨‍💻 Author
+
+**Om Darade**
+- GitHub: [@om-darade03](https://github.com/om-darade03)
+
+---
+
+> Made with ❤️ by Om Darade
